@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oh-bridge"
+version = "0.1.0"
+description = "Bridge between OpenClaw (right brain) and Hermes (left brain)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "RaphaelLcs"},
+]
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+oh-bridge = "oh_bridge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["oh_bridge*"]
